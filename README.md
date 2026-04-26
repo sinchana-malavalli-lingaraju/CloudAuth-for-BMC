@@ -17,7 +17,7 @@ User / Service Account
          │  X-Auth-Token (Redfish session)
          ▼
   ┌─────────────┐
-  │  BMC / iDRAC│  (Redfish API)
+  │  BMC  │  (Redfish API)
   └─────────────┘
 ```
 
