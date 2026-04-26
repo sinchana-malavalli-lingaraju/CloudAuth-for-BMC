@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command cmake -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command cl -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command g++ -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command clang++ -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\Git\\\\mingw64\\\\bin\" | Where-Object { $_.Name -match \"cmake|g\\\\+\\\\+|gcc|make\" } | Select-Object Name)"
+    ]
+  }
+}

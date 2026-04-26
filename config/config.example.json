@@ -1,0 +1,20 @@
+{
+  "azure_ad": {
+    "tenant_id":     "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "client_id":     "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "client_secret": "your-client-secret",
+    "scope":         "https://management.azure.com/.default"
+  },
+  "bmc": {
+    "host":          "192.168.1.100",
+    "port":          443,
+    "verify_ssl":    true,
+    "ca_cert_path":  "/etc/ssl/certs/bmc-ca.pem"
+  },
+  "cache": {
+    "max_entries":        1024,
+    "ttl_slack_seconds":  30
+  },
+  "proxy_port": 8443,
+  "log_level":  "info"
+}
